@@ -1,5 +1,7 @@
 <!doctype html>
-<!-- 我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.2 2026-11-23
+<!-- 我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.3 2026-11-30
+     v4.3：新增步驟 13「打掛繩孔」：兩個 Ø4 圓柱孔（高 10），圓心 (±25, 10)＝圓角圓心，往內 5 mm。
+     加第 2 節進度檔連結（第 2 節開頭顏色區塊＋接續上課區兩個按鈕）。
      v4.2：「接續上課」學生步驟 2 加上老師進度檔網址按鈕。
      v4.1：第 1 節結尾加老師進度檔分享連結（顏色分級：綠＝自己作品、橘＝老師進度檔、紅＝不要匯入 STL）。
      v4.0：接續上課改用「分享設計連結→複製並修改」，學生拿到的是完整可編輯的物件（底板＋4 個切角器），不是一整塊。
@@ -117,6 +119,8 @@ h2.sec{font-size:clamp(24px,4vw,30px);font-weight:900}
 .l1tag{flex:0 0 auto;font-weight:800;white-space:nowrap}.l1row.g .l1tag{color:#15803d}.l1row.o .l1tag{color:#c2410c}.l1row.r .l1tag{color:#b91c1c}
 .l1btn{display:table;margin-top:8px;padding:9px 16px;border-radius:10px;background:#f97316;color:#fff!important;text-decoration:none;font-weight:800}
 .l1btn:hover{background:#ea580c}
+.l2btn{background:#7c3aed}.l2btn:hover{background:#6d28d9}.l2start{border-color:#7c3aed}.l2start h3{color:#6d28d9}
+#tpl .l1btn{display:inline-block;margin-right:8px}
 @media(max-width:600px){.l1row{flex-direction:column;gap:2px}}
 @media(prefers-color-scheme:dark){.l1end{background:transparent}.l1row{color:#1f2937}}
 .check,.warn,.tip{border-radius:10px;padding:9px 14px;margin-top:10px;font-size:15.5px;line-height:1.65}
@@ -201,6 +205,7 @@ table.keys td:first-child{white-space:nowrap}
     <thead><tr><th>部分</th><th>尺寸（左右 × 前後 × 高）</th><th>說明</th></tr></thead>
     <tbody>
       <tr><td><b>完成的名牌</b></td><td class="v">60 × 30 × 4</td><td>第一面疊在第二面上面</td></tr>
+      <tr><td><b>掛繩孔</b></td><td class="v">Ø4 × 2 個</td><td>左後角、右後角，中心往內 5、往內 5（圓角圓心）</td></tr>
       <tr><td>每一面（模板）</td><td class="v">60 × 30 × 2</td><td>四個角是半徑 5 的圓角</td></tr>
       <tr><td>凹槽</td><td class="v">54.96 × 24.9 × 深 1</td><td>底部還有 1 mm 厚；外框寬約 2.5</td></tr>
       <tr><td>文字（兩面都一樣）</td><td class="v">46 × 19 × 2</td><td>放在凹槽正中間，頂面跟外框一樣高</td></tr>
@@ -332,7 +337,7 @@ table.keys td:first-child{white-space:nowrap}
       <h3 style="margin-top:0">🧒 學生：複製老師的進度檔</h3>
       <ol class="todo">
         <li>先登入自己的 Tinkercad（從班級連結進去）。</li>
-        <li>打開老師給的設計網址：<a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 打開老師的進度檔</a><span style="display:block;font-size:13px;color:var(--sub);word-break:break-all;margin-top:4px">https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk</span></li>
+        <li>打開老師給的進度檔（看你要接續哪一節）：<a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 第 1 節進度檔</a><a class="l1btn l2btn" href="https://www.tinkercad.com/things/82iQylyJAGP-?sharecode=CeijrKUDApMRyiByEiDKYQOTEQZQdGEdZB3dYgHLpvo" target="_blank" rel="noopener">📂 第 2 節進度檔</a></li>
         <li>按 <b>「複製並修改」</b>（英文畫面是 <b>Copy and Tinker</b>）。</li>
         <li>會打開一份<b>你自己的</b>設計，裡面的物件跟老師的一模一樣、都是分開的。</li>
         <li>左上角把名稱改成 <span class="n">座號-姓名</span>，例如 <span class="n">60430-王小明</span>。</li>
@@ -449,6 +454,7 @@ const FIG={
  },
  place:()=>DEFS+'<g transform="translate(300 165) scale(0.62) translate(-300 -165)">'+rect(-30,-15,30,15,alpha('pA',22),C('pA'))+`<text x="${X(-8)}" y="${Y(0)+5}" text-anchor="middle" class="lb">底板 60 × 30</text>`+cutter(25,10,25,10)+dimH(25,30,10,'5',30)+dimV(10,15,30,'5',40)+dimH(-30,30,-15,'60',36)+'</g>'+`<text x="12" y="22" class="lbs">切角器：右邊、後面先對齊底板，再往右 15、往後 15</text>`+axes,
  four:()=>DEFS+'<g transform="translate(300 165) scale(0.62) translate(-300 -165)">'+rect(-30,-15,30,15,alpha('pA',22),C('pA'))+cutter(25,10,25,10)+cutter(25,-30,25,-10,true)+cutter(-45,10,-25,10,true)+cutter(-45,-30,-25,-10,true)+`<text x="${X(0)}" y="${Y(0)+5}" text-anchor="middle" class="lb">四個角都有切角器</text></g>`,
+ holes:()=>DEFS+plate()+dimH(-30,30,15,'60')+dimV(-15,15,30,'30')+[25,-25].map(x=>`<circle cx="${X(x)}" cy="${Y(10)}" r="${2*S}" fill="${alpha('hole',35)}" stroke="var(--hole)" stroke-width="2" stroke-dasharray="5 3"/><circle cx="${X(x)}" cy="${Y(10)}" r="2.5" fill="var(--dim)"/>`).join('')+`<text x="${X(25)}" y="${Y(10)-22}" text-anchor="middle" class="dl">Ø4</text><text x="${X(-25)}" y="${Y(10)-22}" text-anchor="middle" class="dl">Ø4</text><g stroke="var(--dim)" stroke-width="1.5"><line x1="${X(25)}" y1="${Y(10)}" x2="${X(30)}" y2="${Y(10)}" stroke-dasharray="3 3"/><line x1="${X(25)}" y1="${Y(10)}" x2="${X(25)}" y2="${Y(15)}" stroke-dasharray="3 3"/></g><text x="${X(27.5)}" y="${Y(10)+18}" text-anchor="middle" class="dl">5</text><text x="${X(0)}" y="${Y(0)+5}" text-anchor="middle" class="lb">兩個孔的中心：往內 5、往內 5</text><text x="${X(0)}" y="${Y(-4)+5}" text-anchor="middle" class="lbs">（就是圓角的圓心）</text>`,
  round:()=>DEFS+plate()+dimH(-30,30,15,'60')+dimV(-15,15,30,'30')+`<circle cx="${X(25)}" cy="${Y(10)}" r="3" fill="var(--dim)"/><text x="${X(18)}" y="${Y(4)}" class="dl" text-anchor="middle">R5</text><line x1="${X(25)}" y1="${Y(10)}" x2="${X(25+R*0.7071)}" y2="${Y(10+R*0.7071)}" stroke="var(--dim)" stroke-width="1.5"/><text x="${X(0)}" y="${Y(0)+5}" text-anchor="middle" class="lb">圓角底板 60 × 30 × 2</text>`,
  hole:()=>DEFS+plate()+recess()+dimH(-27.48,27.48,12.45,'54.96',-44)+dimV(-12.45,12.45,27.48,'24.9',42)+`<text x="${X(0)}" y="${Y(0)+5}" text-anchor="middle" class="lb">孔 54.96 × 24.9 × 1，抬高 1</text>`,
  text:()=>DEFS+plate()+recess()+`<rect x="${X(-23)}" y="${Y(9.5)}" width="${46*S}" height="${19*S}" fill="none" stroke="var(--text)" stroke-width="1.5" stroke-dasharray="5 4"/>`+txt('王小明')+dimH(-23,23,9.5,'46',-38)+dimV(-9.5,9.5,23,'19',52),
@@ -502,10 +508,17 @@ const L1END=`<div class="l1end" id="L1share">
   <h3>🔗 第 1 節結束：下次上課怎麼接著做？</h3>
   <div class="l1row g"><span class="l1tag">🟢 先這樣做</span><div><b>打開自己的作品繼續做。</b>從班級連結登入 →「我的設計」→ 點自己的名牌（例如 60430-王小明）→「修改」。物件都還分開，跟上次一樣。</div></div>
   <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「座號-姓名」→ 對照畫面，從還沒做的那一步接著做。
-    <a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 打開老師的進度檔</a></div></div>
+    <a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 第 1 節進度檔</a></div></div>
   <div class="l1row r"><span class="l1tag">🔴 不要這樣做</span><div>不要匯出 STL 再匯入。匯入後會變成<b>一整塊</b>，孔不見，沒辦法繼續做。</div></div>
 </div>`;
-const LESSONS=[{id:'L1',tag:'第 1 節',title:'做「模板」：切角器切出圓角＋挖凹槽',steps:['s1','s2','s3','s4','s5','s6','s7'],end:L1END},{id:'L2',tag:'第 2 節',title:'兩面文字、翻面合體',steps:['s8','s9','s10','s11','s12']}];
+const L2START=`<div class="l1end l2start" id="L2share">
+  <h3>🔗 第 2 節開始：上次的作品在哪裡？</h3>
+  <div class="l1row g"><span class="l1tag">🟢 先這樣做</span><div><b>打開自己的作品繼續做。</b>從班級連結登入 →「我的設計」→ 點自己的名牌 →「修改」。</div></div>
+  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的第 2 節進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「座號-姓名」→ 從還沒做的那一步接著做。
+    <a class="l1btn l2btn" href="https://www.tinkercad.com/things/82iQylyJAGP-?sharecode=CeijrKUDApMRyiByEiDKYQOTEQZQdGEdZB3dYgHLpvo" target="_blank" rel="noopener">📂 第 2 節進度檔</a></div></div>
+  <div class="l1row r"><span class="l1tag">🔴 不要這樣做</span><div>不要匯出 STL 再匯入，會變成一整塊，沒辦法繼續做。</div></div>
+</div>`;
+const LESSONS=[{id:'L1',tag:'第 1 節',title:'做「模板」：切角器切出圓角＋挖凹槽',steps:['s1','s2','s3','s4','s5','s6','s7'],end:L1END},{id:'L2',start:L2START,tag:'第 2 節',title:'兩面文字、翻面合體',steps:['s8','s9','s10','s11','s12','s13']}];
 
 /* 對齊黑點小圖：targets 例 ['x1','y1'] */
 const DOTPOS={x0:[62,132],x1:[122,132],x2:[182,132],y0:[40,112],y1:[52,82],y2:[64,52],z0:[226,112],z1:[226,82],z2:[226,52]};
@@ -731,7 +744,22 @@ const STEPS={
    {d:`按 ${K('Ctrl')}＋${K('A')} 全選，再按 ${K('Ctrl')}＋${K('G')} 群組。`},
    {d:'滑鼠移到白點上，看尺寸。'}
   ],
-  check:`完成！尺寸是 ${N('60 × 30 × 4')}。上面是名字，翻過來是班級座號。`}
+  check:`尺寸是 ${N('60 × 30 × 4')}。上面是名字，翻過來是班級座號。接下來打掛繩孔。`},
+ s13:{t:'打掛繩孔',min:8,fig:'holes',cap:'俯視圖：兩個孔在左後角和右後角，中心離邊邊都是 5 mm。',
+  goal:'在名牌上面兩個角各打一個 <b>Ø4（直徑 4 mm）</b>的洞，可以穿繩子掛起來。孔的中心剛好就是圓角的圓心，往內 5 mm、往內 5 mm。',
+  vals:V('孔','4 × 4 × 10')+V('側','48')+V('往左','3','← 按 3 下')+V('往前','3','↓ 按 3 下')+V('複製往左','50','Shift+← 按 5 下'),
+  todo:[
+   {d:'拖一個 <b>圓柱</b> 出來，按右上角的 <b>「孔」</b>，放在名牌旁邊。'},
+   {d:`看右上角的面板，<b>側</b> 打 ${N('48')}，斜切 ${N('0')}，線段 ${N('1')}（跟切角器一樣）。`+PANEL('圓柱',true,[['側',48,64],['斜切',0,10],['線段',1,10]])},
+   ...SIZE('4','4','10','圓柱孔'),
+   {d:'<b>為什麼高 10？</b>名牌只有 4 mm 厚，孔做高一點（10），一定能從上到下整個穿過去。孔要<b>放在工作平面上</b>（不要抬高）。'},
+   ...ALIGN('名牌','圓柱孔',['x2','y2'],'圓柱孔移到名牌的右後角，貼著右邊和後面。'),
+   {d:`只點圓柱孔，按 ${K('←')} <b>3 下</b>、${K('↓')} <b>3 下</b>。（方向鍵一下 1 mm）`,see:'孔往裡面移 3 mm。孔的中心離右邊 5、離後面 5。'},
+   {d:`圓柱孔還選著，按 ${K('Ctrl')}＋${K('D')} 複製，再按住 ${K('Shift')} 按 ${K('←')} <b>5 下</b>（50 mm）。`,see:'第二個孔跑到左後角，跟第一個左右對稱。'},
+   {d:`按 ${K('Ctrl')}＋${K('A')} 全選，再按 ${K('Ctrl')}＋${K('G')} 群組。`,see:'兩個角出現圓圓的洞，從上面看得到下面的格子。'}
+  ],
+  check:`尺寸還是 ${N('60 × 30 × 4')}，左後角、右後角各有一個 Ø4 的洞，洞沒有切到字。`,
+  warn:'按 <b>Ctrl＋G</b>（聯集群組）孔才會挖下去，不要按 Ctrl＋B。如果洞切到字，先 Ctrl＋Z，把名字縮小一點再做。'}
 };
 
 /* ===== 先認識：圖 ===== */
@@ -748,7 +776,7 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
 const ORDER=LESSONS.flatMap(L=>L.steps);
 const prog=()=>{$('#progBar').style.width=(ORDER.filter(id=>state[id]).length/ORDER.length*100)+'%'};
 let num=0;
-$('#lessons').innerHTML=LESSONS.map(L=>`<section id="${L.id}"><div class="lesson-h"><span class="tag">${L.tag}</span><h2>${L.title}</h2><span style="color:var(--sub);font-size:14px">約 ${L.steps.reduce((a,id)=>a+STEPS[id].min,0)} 分鐘</span></div>`+
+$('#lessons').innerHTML=LESSONS.map(L=>`<section id="${L.id}"><div class="lesson-h"><span class="tag">${L.tag}</span><h2>${L.title}</h2><span style="color:var(--sub);font-size:14px">約 ${L.steps.reduce((a,id)=>a+STEPS[id].min,0)} 分鐘</span></div>`+(L.start||'')+
  L.steps.map(id=>{const s=STEPS[id];num++;const f=!!s.fig;
   return `<article class="step${state[id]?' done':''}" id="${id}"><header><div class="sn">${num}</div><div><h3>${s.t}</h3><div class="meta">約 ${s.min} 分鐘</div></div></header>
   <div class="body${f?'':' full'}"><div><p class="goal">${s.goal}</p>${s.vals?`<div class="vals">${s.vals}</div>`:''}
@@ -768,7 +796,7 @@ function renderNames(){
 ['#nameA','#nameB'].forEach(s=>$(s).addEventListener('input',renderNames)); renderNames();
 
 /* ===== 最後檢查 ===== */
-const FINAL=['完成的名牌是 60 × 30 × 4（滑鼠移到白點上看）','四個角都是圓角','第一面的字在凹槽正中間，沒有錯字、沒有方框','第二面翻過來看，字是正的（不是鏡子裡的反字）','畫面上只有名牌，沒有多的零件','檔名是「座號_姓名.stl」'];
+const FINAL=['完成的名牌是 60 × 30 × 4（滑鼠移到白點上看）','左後角、右後角各有一個 Ø4 掛繩孔，沒有切到字','四個角都是圓角','第一面的字在凹槽正中間，沒有錯字、沒有方框','第二面翻過來看，字是正的（不是鏡子裡的反字）','畫面上只有名牌，沒有多的零件','檔名是「座號_姓名.stl」'];
 $('#finalCheck').innerHTML=FINAL.map((f,i)=>`<li><input type="checkbox" id="fc${i}" ${state['fc'+i]?'checked':''}><label for="fc${i}">${f}</label></li>`).join('');
 document.querySelectorAll('#finalCheck input').forEach(cb=>cb.addEventListener('change',e=>{state[e.target.id]=e.target.checked;save()}));
 
