@@ -1,5 +1,6 @@
 <!doctype html>
-<!-- 我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.3 2026-11-30
+<!-- 我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.4 2026-12-03
+     v4.4：新增第 3 節（打掛繩孔、匯出交件）與第 3 節進度檔連結。
      v4.3：新增步驟 13「打掛繩孔」：兩個 Ø4 圓柱孔（高 10），圓心 (±25, 10)＝圓角圓心，往內 5 mm。
      加第 2 節進度檔連結（第 2 節開頭顏色區塊＋接續上課區兩個按鈕）。
      v4.2：「接續上課」學生步驟 2 加上老師進度檔網址按鈕。
@@ -119,6 +120,7 @@ h2.sec{font-size:clamp(24px,4vw,30px);font-weight:900}
 .l1tag{flex:0 0 auto;font-weight:800;white-space:nowrap}.l1row.g .l1tag{color:#15803d}.l1row.o .l1tag{color:#c2410c}.l1row.r .l1tag{color:#b91c1c}
 .l1btn{display:table;margin-top:8px;padding:9px 16px;border-radius:10px;background:#f97316;color:#fff!important;text-decoration:none;font-weight:800}
 .l1btn:hover{background:#ea580c}
+.l3btn{background:#0891b2}.l3btn:hover{background:#0e7490}.l3start{border-color:#0891b2}.l3start h3{color:#0e7490}
 .l2btn{background:#7c3aed}.l2btn:hover{background:#6d28d9}.l2start{border-color:#7c3aed}.l2start h3{color:#6d28d9}
 #tpl .l1btn{display:inline-block;margin-right:8px}
 @media(max-width:600px){.l1row{flex-direction:column;gap:2px}}
@@ -183,13 +185,13 @@ table.keys td:first-child{white-space:nowrap}
 
 <nav class="top"><div class="wrap">
   <a class="brand" href="#top">🏷️ 我的 3D 名牌</a>
-  <a href="#spec">統一規格</a><a href="#login">登入</a><a href="#basics">先認識</a><a href="#flow">流程</a><a href="#start">關鍵數字</a><a href="#tpl" style="color:#c2410c">⚡接續上課</a><a href="#L1">第 1 節</a><a href="#L2">第 2 節</a><a href="#export">匯出</a><a href="#mistakes">常見錯誤</a><a href="#teacher">老師</a>
+  <a href="#spec">統一規格</a><a href="#login">登入</a><a href="#basics">先認識</a><a href="#flow">流程</a><a href="#start">關鍵數字</a><a href="#tpl" style="color:#c2410c">⚡接續上課</a><a href="#L1">第 1 節</a><a href="#L2">第 2 節</a><a href="#L3">第 3 節</a><a href="#export">匯出</a><a href="#mistakes">常見錯誤</a><a href="#teacher">老師</a>
 </div><div class="prog"><i id="progBar"></i></div></nav>
 
 <main class="wrap" id="top">
 <div class="hero">
   <div>
-    <div class="eyebrow">TINKERCAD 3D 設計 ・ 五、六年級 ・ 2 節課</div>
+    <div class="eyebrow">TINKERCAD 3D 設計 ・ 五、六年級 ・ 3 節課</div>
     <h1>做一片自己的<br>雙面 3D 名牌</h1>
     <p>全班的名牌要一起送去 3D 列印，所以<b>每個人的尺寸都要一模一樣</b>。正面放名字、背面放班級，兩面疊起來剛好 <span class="n">60 × 30 × 4 mm</span>。每個數字都照網頁打，就不會出錯。</p>
     <div class="chips"><span class="chip">📐 全部用打數字的方式</span><span class="chip">✂️ 做「切角器」切出圓角</span><span class="chip">🔄 兩面文字、翻面合體</span></div>
@@ -337,7 +339,7 @@ table.keys td:first-child{white-space:nowrap}
       <h3 style="margin-top:0">🧒 學生：複製老師的進度檔</h3>
       <ol class="todo">
         <li>先登入自己的 Tinkercad（從班級連結進去）。</li>
-        <li>打開老師給的進度檔（看你要接續哪一節）：<a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 第 1 節進度檔</a><a class="l1btn l2btn" href="https://www.tinkercad.com/things/82iQylyJAGP-?sharecode=CeijrKUDApMRyiByEiDKYQOTEQZQdGEdZB3dYgHLpvo" target="_blank" rel="noopener">📂 第 2 節進度檔</a></li>
+        <li>打開老師給的進度檔（看你要接續哪一節）：<a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 第 1 節進度檔</a><a class="l1btn l2btn" href="https://www.tinkercad.com/things/82iQylyJAGP-?sharecode=CeijrKUDApMRyiByEiDKYQOTEQZQdGEdZB3dYgHLpvo" target="_blank" rel="noopener">📂 第 2 節進度檔</a><a class="l1btn l3btn" href="https://www.tinkercad.com/things/iEMApgIct08-?sharecode=1GX2G9uokjF2u0hDDZv_k2XcmeowpvhbD6eosoblXw0" target="_blank" rel="noopener">📂 第 3 節進度檔</a></li>
         <li>按 <b>「複製並修改」</b>（英文畫面是 <b>Copy and Tinker</b>）。</li>
         <li>會打開一份<b>你自己的</b>設計，裡面的物件跟老師的一模一樣、都是分開的。</li>
         <li>左上角把名稱改成 <span class="n">座號-姓名</span>，例如 <span class="n">60430-王小明</span>。</li>
@@ -409,7 +411,7 @@ table.keys td:first-child{white-space:nowrap}
   </div>
 </section>
 
-<footer>我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.3（2026-11-30）｜流程參考同事 Codeblocks 專案｜大橋國小資訊課｜Tinkercad 為 Autodesk 產品，介面可能隨版本更新</footer>
+<footer>我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.4（2026-12-03）｜流程參考同事 Codeblocks 專案｜大橋國小資訊課｜Tinkercad 為 Autodesk 產品，介面可能隨版本更新</footer>
 </main>
 
 <script>
@@ -518,7 +520,15 @@ const L2START=`<div class="l1end l2start" id="L2share">
     <a class="l1btn l2btn" href="https://www.tinkercad.com/things/82iQylyJAGP-?sharecode=CeijrKUDApMRyiByEiDKYQOTEQZQdGEdZB3dYgHLpvo" target="_blank" rel="noopener">📂 第 2 節進度檔</a></div></div>
   <div class="l1row r"><span class="l1tag">🔴 不要這樣做</span><div>不要匯出 STL 再匯入，會變成一整塊，沒辦法繼續做。</div></div>
 </div>`;
-const LESSONS=[{id:'L1',tag:'第 1 節',title:'做「模板」：切角器切出圓角＋挖凹槽',steps:['s1','s2','s3','s4','s5','s6','s7'],end:L1END},{id:'L2',start:L2START,tag:'第 2 節',title:'兩面文字、翻面合體',steps:['s8','s9','s10','s11','s12','s13']}];
+const L3START=`<div class="l1end l3start" id="L3share">
+  <h3>🔗 第 3 節開始：上次的作品在哪裡？</h3>
+  <div class="l1row g"><span class="l1tag">🟢 先這樣做</span><div><b>打開自己的作品繼續做。</b>從班級連結登入 →「我的設計」→ 點自己的名牌 →「修改」。</div></div>
+  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的第 3 節進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「座號-姓名」→ 從還沒做的那一步接著做。
+    <a class="l1btn l3btn" href="https://www.tinkercad.com/things/iEMApgIct08-?sharecode=1GX2G9uokjF2u0hDDZv_k2XcmeowpvhbD6eosoblXw0" target="_blank" rel="noopener">📂 第 3 節進度檔</a></div></div>
+  <div class="l1row r"><span class="l1tag">🔴 不要這樣做</span><div>不要匯出 STL 再匯入，會變成一整塊，沒辦法繼續做。</div></div>
+  <p style="margin:10px 0 0;font-size:15px">這一節做完掛繩孔後，接著做 <a href="#export"><b>匯出 STL 交件</b></a>。</p>
+</div>`;
+const LESSONS=[{id:'L1',tag:'第 1 節',title:'做「模板」：切角器切出圓角＋挖凹槽',steps:['s1','s2','s3','s4','s5','s6','s7'],end:L1END},{id:'L2',start:L2START,tag:'第 2 節',title:'兩面文字、翻面合體',steps:['s8','s9','s10','s11','s12']},{id:'L3',start:L3START,tag:'第 3 節',title:'打掛繩孔、匯出交件',steps:['s13']}];
 
 /* 對齊黑點小圖：targets 例 ['x1','y1'] */
 const DOTPOS={x0:[62,132],x1:[122,132],x2:[182,132],y0:[40,112],y1:[52,82],y2:[64,52],z0:[226,112],z1:[226,82],z2:[226,52]};
