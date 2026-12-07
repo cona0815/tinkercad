@@ -1,5 +1,6 @@
 <!doctype html>
-<!-- 我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.6 2026-12-07
+<!-- 我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.7 2026-12-07
+     v4.7：設計名稱與 STL 檔名一律改用班級座號 5 碼（例 60101）。
      v4.6：上方選單「匯出」後面加「🔍 STL 檢查」連結（紅底白字）。
      v4.5：交件區加「名牌 STL 檢查站」連結（check/）。
      v4.4：新增第 3 節（打掛繩孔、匯出交件）與第 3 節進度檔連結。
@@ -346,7 +347,7 @@ table.keys td:first-child{white-space:nowrap}
         <li>打開老師給的進度檔（看你要接續哪一節）：<a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 第 1 節進度檔</a><a class="l1btn l2btn" href="https://www.tinkercad.com/things/82iQylyJAGP-?sharecode=CeijrKUDApMRyiByEiDKYQOTEQZQdGEdZB3dYgHLpvo" target="_blank" rel="noopener">📂 第 2 節進度檔</a><a class="l1btn l3btn" href="https://www.tinkercad.com/things/iEMApgIct08-?sharecode=1GX2G9uokjF2u0hDDZv_k2XcmeowpvhbD6eosoblXw0" target="_blank" rel="noopener">📂 第 3 節進度檔</a></li>
         <li>按 <b>「複製並修改」</b>（英文畫面是 <b>Copy and Tinker</b>）。</li>
         <li>會打開一份<b>你自己的</b>設計，裡面的物件跟老師的一模一樣、都是分開的。</li>
-        <li>左上角把名稱改成 <span class="n">座號-姓名</span>，例如 <span class="n">60430-王小明</span>。</li>
+        <li>左上角把名稱改成 <span class="n">班級座號</span>，例如 <span class="n">60101</span>。</li>
         <li>從下一步接著做（步驟 5 進度檔 → 從 <a href="#s6"><b>步驟 6</b></a> 開始）。</li>
       </ol>
     </div>
@@ -375,7 +376,7 @@ table.keys td:first-child{white-space:nowrap}
       <li>點空白處取消選取，確認畫面上<b>只有一個名牌</b>（60 × 30 × 4），沒有多餘的零件。</li>
       <li>按右上角的<b>「匯出」</b>。</li>
       <li>選<b>「設計中的所有內容」</b>，格式按 <b>.STL</b>，檔案會下載到電腦。</li>
-      <li>把檔名改成 <b>座號_姓名.stl</b>，例如 <span class="n">07_王小明.stl</span>，上傳到老師指定的地方。</li>
+      <li>把檔名改成 <b>班級座號.stl</b>，例如 <span class="n">60101.stl</span>（601 班 01 號），上傳到老師指定的地方。</li>
     </ol>
     <div class="tip"><b>💡</b>STL 檔不記錄單位。老師在切片軟體打開時，要選 <b>毫米（mm）</b>、比例 <b>100%</b>，尺寸才會是 60 × 30 × 4。</div>
   </div>
@@ -416,7 +417,7 @@ table.keys td:first-child{white-space:nowrap}
   </div>
 </section>
 
-<footer>我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.6（2026-12-07）｜流程參考同事 Codeblocks 專案｜大橋國小資訊課｜Tinkercad 為 Autodesk 產品，介面可能隨版本更新</footer>
+<footer>我的 3D 名牌｜Tinkercad 雙面名牌教學 v4.7（2026-12-07）｜流程參考同事 Codeblocks 專案｜大橋國小資訊課｜Tinkercad 為 Autodesk 產品，介面可能隨版本更新</footer>
 </main>
 
 <script>
@@ -513,22 +514,22 @@ $('#heroSvg').innerHTML=FIG.hero();
 const V=(l,v,n='')=>`<div class="val">${l}<b>${v}</b>${n?`<small>${n}</small>`:''}</div>`;
 const L1END=`<div class="l1end" id="L1share">
   <h3>🔗 第 1 節結束：下次上課怎麼接著做？</h3>
-  <div class="l1row g"><span class="l1tag">🟢 先這樣做</span><div><b>打開自己的作品繼續做。</b>從班級連結登入 →「我的設計」→ 點自己的名牌（例如 60430-王小明）→「修改」。物件都還分開，跟上次一樣。</div></div>
-  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「座號-姓名」→ 對照畫面，從還沒做的那一步接著做。
+  <div class="l1row g"><span class="l1tag">🟢 先這樣做</span><div><b>打開自己的作品繼續做。</b>從班級連結登入 →「我的設計」→ 點自己的名牌（例如 60101）→「修改」。物件都還分開，跟上次一樣。</div></div>
+  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「班級座號」（例如 60101）→ 對照畫面，從還沒做的那一步接著做。
     <a class="l1btn" href="https://www.tinkercad.com/things/7acD2pkYLlK-copy-of-60430-?sharecode=1NBw1B5BmQIL9vs60eg1Ar5n_tRQDinIKjLE3qvSjCk" target="_blank" rel="noopener">📂 第 1 節進度檔</a></div></div>
   <div class="l1row r"><span class="l1tag">🔴 不要這樣做</span><div>不要匯出 STL 再匯入。匯入後會變成<b>一整塊</b>，孔不見，沒辦法繼續做。</div></div>
 </div>`;
 const L2START=`<div class="l1end l2start" id="L2share">
   <h3>🔗 第 2 節開始：上次的作品在哪裡？</h3>
   <div class="l1row g"><span class="l1tag">🟢 先這樣做</span><div><b>打開自己的作品繼續做。</b>從班級連結登入 →「我的設計」→ 點自己的名牌 →「修改」。</div></div>
-  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的第 2 節進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「座號-姓名」→ 從還沒做的那一步接著做。
+  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的第 2 節進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「班級座號」（例如 60101）→ 從還沒做的那一步接著做。
     <a class="l1btn l2btn" href="https://www.tinkercad.com/things/82iQylyJAGP-?sharecode=CeijrKUDApMRyiByEiDKYQOTEQZQdGEdZB3dYgHLpvo" target="_blank" rel="noopener">📂 第 2 節進度檔</a></div></div>
   <div class="l1row r"><span class="l1tag">🔴 不要這樣做</span><div>不要匯出 STL 再匯入，會變成一整塊，沒辦法繼續做。</div></div>
 </div>`;
 const L3START=`<div class="l1end l3start" id="L3share">
   <h3>🔗 第 3 節開始：上次的作品在哪裡？</h3>
   <div class="l1row g"><span class="l1tag">🟢 先這樣做</span><div><b>打開自己的作品繼續做。</b>從班級連結登入 →「我的設計」→ 點自己的名牌 →「修改」。</div></div>
-  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的第 3 節進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「座號-姓名」→ 從還沒做的那一步接著做。
+  <div class="l1row o"><span class="l1tag">🟠 沒有作品或做錯</span><div><b>用老師的第 3 節進度檔。</b>按下面的按鈕 →「複製並修改」（Copy and Tinker）→ 左上角改名成「班級座號」（例如 60101）→ 從還沒做的那一步接著做。
     <a class="l1btn l3btn" href="https://www.tinkercad.com/things/iEMApgIct08-?sharecode=1GX2G9uokjF2u0hDDZv_k2XcmeowpvhbD6eosoblXw0" target="_blank" rel="noopener">📂 第 3 節進度檔</a></div></div>
   <div class="l1row r"><span class="l1tag">🔴 不要這樣做</span><div>不要匯出 STL 再匯入，會變成一整塊，沒辦法繼續做。</div></div>
   <p style="margin:10px 0 0;font-size:15px">這一節做完掛繩孔後，接著做 <a href="#export"><b>匯出 STL 交件</b></a>。</p>
@@ -600,7 +601,7 @@ const STEPS={
  s1:{t:'開新設計、設定格線',min:4,goal:'先把工作環境準備好，後面打的數字才會準。',
   todo:[
    {d:'照上面「班級連結與登入」進入自己的班級，在<b>「我們的活動」</b>底下按<b>「新設計」</b>。',see:'出現藍色格子的工作平面。'},
-   {d:'點左上角的設計名稱（一串英文），改成 <b>座號-姓名-名牌</b>，例如 07-王小明-名牌。',see:'左上角變成你的名字。'},
+   {d:'點左上角的設計名稱（一串英文），改成 <b>班級座號</b>，例如 60101（601 班 01 號）。',see:'左上角變成你的班級座號。'},
    {d:`看右下角的 <b>「鎖點格線」</b>，確定是 ${N('1.0 mm')}。`,see:'如果不是 1.0，點它改成 1.0 mm。'},
    {d:'點左邊的 <b>小房子</b>（主視圖）。',see:'工作平面回到正前方斜斜往下看的角度。之後要對齊時，都先回到這個角度，黑點的位置才會跟網頁的圖一樣。'}
   ],check:'右下角鎖點格線顯示 1.0 mm。'},
